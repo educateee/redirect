@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <script>
+      var params = new URLSearchParams(window.location.search);
+      var link = params.get('link');
+      if (link) {
+        window.location.href = link;
+      }
+    </script>
+  </head>
+  <body>
+    <p>A redirecionar...</p>
+  </body>
+</html>
